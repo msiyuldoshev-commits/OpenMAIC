@@ -4,7 +4,6 @@ import { PHASE_PRODUCTION_BUILD } from 'next/constants';
 const nextConfig: NextConfig = {
   // Keep Next dev from creating or rewriting repository agent instructions.
   agentRules: false,
-...(process.env.VERCEL ? {} : { output: 'standalone' }),
   // The browser's OAuth callback carries a single-use code and state in its query.
   logging: { incomingRequests: { ignore: [/^\/auth\/callback(?:[/?]|$)/] } },
   env: {
