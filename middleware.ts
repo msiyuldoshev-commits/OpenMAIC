@@ -103,3 +103,4 @@ export const config = {
   // forwarding buffers POST bodies and would deadlock a bidirectional stream.
   matcher: ['/((?!_next/static|_next/image|favicon.ico|logos/|api/sandbox/preview/tunnel$).*)'],
 };
+export const runtime = 'nodejs';
